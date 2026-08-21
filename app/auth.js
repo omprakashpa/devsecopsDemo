@@ -17,7 +17,7 @@ Hardcoded JWT Secret (Intentional)
 ====================================================
 */
 
-const JWT_SECRET = "mySuperSecretKey123";
+const JWT_SECRET = "mySuperSecretKey1234";
 
 /*
 ====================================================
